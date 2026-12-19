@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### 🚀 A Practical Collection of Java OOP Programs
+### 🚀 A Practical Collection of Java Object Oriented Programming Programs
 
 **A clean and beginner-friendly Java repository created to practice and demonstrate core Object-Oriented Programming concepts through practical examples.**
 
